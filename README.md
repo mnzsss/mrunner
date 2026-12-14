@@ -93,6 +93,12 @@ If you have ideas, bug reports, or improvements, open an issue or submit a pull 
 
 ---
 
+## Author
+
+Built by [Gabriel Menezes](https://mnzs.dev).
+
+---
+
 ## License
 
 MIT License
