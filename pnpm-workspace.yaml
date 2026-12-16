@@ -2,11 +2,6 @@ packages:
   - apps/*
   - packages/*
 
-allowBuilds:
-  '@sentry/cli': set this to true or false
-  esbuild: set this to true or false
-  msw: set this to true or false
-
 onlyBuiltDependencies:
   - '@sentry/cli'
   - esbuild
